@@ -10,7 +10,10 @@
 - Création du dépôt Git local, puis du dépôt GitHub public (https://github.com/TAD224/GestionStock), premiers commits et premier envoi (`git push`).
 
 **Fatoumata Koumba Diallo**
-- À compléter par Fatoumata : ce qu'elle a fait, essayé ou installé cette semaine.
+- Installation de Chocolatey, Python et Node.js (v26) sur Windows, puis `npm install` dans le projet (505 paquets).
+- Création d'un compte Expo et connexion avec `npx expo login`.
+- Test de l'application sur iPhone avec Expo Go : le Wi-Fi bloquait la connexion directe, donc utilisation du mode tunnel (`npx expo start --tunnel`).
+- Essai d'affichage dans le navigateur (`npx expo start --web`).
 
 ### Erreurs rencontrées
 
